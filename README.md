@@ -6,6 +6,7 @@ Use MuAPI's unified API to generate GPT Image images, create Sora videos, and ru
 
 ## Related Projects
 
+- [OpenAI API on Hugging Face](https://huggingface.co/Muapi/OpenAI-API)
 - [GPT Image API](https://github.com/Anil-matcha/GPT-Image-3-API) — image generation and editing examples.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — generative media tools and workflows.
 - [AI Video API](https://github.com/Anil-matcha/AI-Video-API) — video model API examples.
